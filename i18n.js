@@ -2885,6 +2885,216 @@ PFD : le vario fonctionne comme sur un vrai PFD (aiguille partant de la droite, 
 Logbook : récap décollage / atterrissage rangé en cartes lisibles (Atterrissage, Vent, Décollage, Virages).	Logbook: takeoff / landing summary laid out in clear cards (Landing, Wind, Takeoff, Turns).	Logbook: resumen de despegue / aterrizaje ordenado en tarjetas legibles (Aterrizaje, Viento, Despegue, Virajes).
 Admin rangé en 4 onglets : Carte de briefing, Application, Mobile, Données.	Admin organised into 4 tabs: Briefing card, App, Mobile, Data.	Admin ordenado en 4 pestañas: Tarjeta de briefing, Aplicación, Móvil, Datos.
 Twitch, À bord et Outils : textes explicatifs remplacés par de petits (i) qui s'affichent au survol.	Twitch, On board and Tools: explanatory texts replaced by small (i) tooltips shown on hover.	Twitch, A bordo y Herramientas: los textos explicativos se sustituyen por pequeños (i) que aparecen al pasar el ratón.
+# v2.5 — quiz manuel, X-Plane, dons
+). Les majuscules, accents et une petite faute de frappe sont tolérés. Type « Nombre » : le plus proche gagne. Les champs laissés vides prennent les réglages ci-dessus.	). Capitals, accents and a small typo are tolerated. "Number" type: the closest answer wins. Empty fields use the settings above.	). Se toleran mayúsculas, acentos y una pequeña errata. Tipo «Número»: gana el más cercano. Los campos vacíos usan los ajustes de arriba.
++ Ajouter une question	+ Add a question	+ Añadir una pregunta
+127.0.0.1 si X-Plane tourne sur ce PC. Sinon, l'adresse IP du PC de X-Plane sur ton réseau local.	127.0.0.1 if X-Plane runs on this PC. Otherwise, the IP address of the X-Plane PC on your local network.	127.0.0.1 si X-Plane se ejecuta en este PC. Si no, la dirección IP del PC de X-Plane en tu red local.
+49000 par défaut (X-Plane → Réglages → Réseau → « Port UDP »).	49000 by default (X-Plane → Settings → Network → "UDP port").	49000 por defecto (X-Plane → Ajustes → Red → «Puerto UDP»).
+Active d'abord « À bord ».	Enable "On board" first.	Activa primero «A bordo».
+Adresse de X-Plane	X-Plane address	Dirección de X-Plane
+Apparition (min après décollage)	Appears at (min after takeoff)	Aparición (min tras el despegue)
+Au hasard	Random	Al azar
+Aucun simulateur détecté : lance MSFS 2020/2024 ou X-Plane 11/12 avec un vol chargé, puis réessaie.	No simulator detected: start MSFS 2020/2024 or X-Plane 11/12 with a flight loaded, then try again.	Ningún simulador detectado: inicia MSFS 2020/2024 o X-Plane 11/12 con un vuelo cargado y vuelve a intentarlo.
+Aucune question pour l'instant : ajoute la première ci-dessous.	No questions yet: add the first one below.	Aún no hay preguntas: añade la primera abajo.
+Automatique (MSFS ou X-Plane)	Automatic (MSFS or X-Plane)	Automático (MSFS o X-Plane)
+Automatique (questions générées)	Automatic (generated questions)	Automático (preguntas generadas)
+Automatique : FlightBrief invente les questions (ville sous les ailes, pays, altitude, distance restante). Manuel : tu écris tes propres questions, avec leurs réponses, leur moment d'apparition et leur temps de réponse.	Automatic: FlightBrief makes up the questions (city below the wings, country, altitude, remaining distance). Manual: you write your own questions, with their answers, when they appear and how long viewers have to answer.	Automático: FlightBrief inventa las preguntas (ciudad bajo las alas, país, altitud, distancia restante). Manual: escribes tus propias preguntas, con sus respuestas, su momento de aparición y su tiempo de respuesta.
+Automatique : FlightBrief se connecte au simulateur qui répond (MSFS 2020/2024 via SimConnect, ou X-Plane 11/12). Rien à installer dans X-Plane : FlightBrief lit ses données en réseau (UDP, port 49000 par défaut).	Automatic: FlightBrief connects to whichever simulator answers (MSFS 2020/2024 via SimConnect, or X-Plane 11/12). Nothing to install in X-Plane: FlightBrief reads its data over the network (UDP, port 49000 by default).	Automático: FlightBrief se conecta al simulador que responda (MSFS 2020/2024 vía SimConnect, o X-Plane 11/12). Nada que instalar en X-Plane: FlightBrief lee sus datos por red (UDP, puerto 49000 por defecto).
+Dans l'ordre de la liste	In list order	En el orden de la lista
+Don	Donate	Donar
+Délai compté à partir du début de la croisière.	Delay counted from the start of the cruise.	Retardo contado desde el inicio del crucero.
+Ex. : 853	E.g.: 853	Ej.: 853
+Ex. : Quel est le surnom de l'A380 ?	E.g.: What is the A380's nickname?	Ej.: ¿Cuál es el apodo del A380?
+Il faut un vol en cours (tracker lancé ou embarquement ouvert).	A flight must be in progress (tracker started or boarding open).	Hace falta un vuelo en curso (tracker iniciado o embarque abierto).
+Impossible maintenant : position de l'avion pas encore connue.	Not possible right now: aircraft position not known yet.	Imposible ahora: posición del avión aún desconocida.
+Le plus proche gagne.	Closest answer wins.	Gana el más cercano.
+Liste épuisée : continuer avec des questions automatiques	List used up: continue with automatic questions	Lista agotada: seguir con preguntas automáticas
+Manuel (mes questions)	Manual (my questions)	Manual (mis preguntas)
+Mes questions	My questions	Mis preguntas
+Miles pour le gagnant	Miles for the winner	Millas para el ganador
+Nombre (le plus proche)	Number (closest wins)	Número (gana el más cercano)
+Ordre des questions sans horaire	Order of unscheduled questions	Orden de las preguntas sin horario
+Plusieurs bonnes réponses : sépare-les par	Several correct answers: separate them with	Varias respuestas correctas: sepáralas con
+Port UDP de X-Plane	X-Plane UDP port	Puerto UDP de X-Plane
+Pose un quiz du hublot maintenant (en mode manuel : la prochaine question de ta liste)	Ask a window quiz now (manual mode: the next question in your list)	Lanza un quiz de la ventanilla ahora (modo manual: la siguiente pregunta de tu lista)
+Poser cette question maintenant (vol en cours)	Ask this question now (flight in progress)	Hacer esta pregunta ahora (vuelo en curso)
+Premier quiz après	First quiz after	Primer quiz tras
+Question incomplète : il faut un texte et une réponse (un nombre pour le type « Nombre »).	Incomplete question: it needs a text and an answer (a number for the "Number" type).	Pregunta incompleta: necesita un texto y una respuesta (un número para el tipo «Número»).
+Question {0}	Question {0}	Pregunta {0}
+Quiz posé dans le chat ✓	Quiz posted in the chat ✓	Quiz publicado en el chat ✓
+Réponse	Answer	Respuesta
+Simulateur	Simulator	Simulador
+Simulateur utilisé	Simulator used	Simulador utilizado
+Soutenir FlightBrief (don PayPal)	Support FlightBrief (PayPal donation)	Apoyar FlightBrief (donación PayPal)
+Suivi du vol (MSFS / X-Plane)	Flight tracking (MSFS / X-Plane)	Seguimiento del vuelo (MSFS / X-Plane)
+Supprimer cette question ?	Delete this question?	¿Eliminar esta pregunta?
+Temps de réponse (s)	Answer time (s)	Tiempo de respuesta (s)
+Temps pour répondre	Time to answer	Tiempo para responder
+Toutes tes questions ont déjà été posées pendant ce vol.	All your questions have already been asked during this flight.	Todas tus preguntas ya se han hecho durante este vuelo.
+Un quiz est déjà en cours.	A quiz is already running.	Ya hay un quiz en curso.
+Vide : la question arrive au fil de l'intervalle, pendant la croisière	Empty: the question comes up at the regular interval, during cruise	Vacío: la pregunta llega según el intervalo, durante el crucero
+au fil du vol	during the flight	durante el vuelo
+déjà posée ce vol	already asked this flight	ya hecha en este vuelo
+ft, NM, kg…	ft, NM, kg…	ft, NM, kg…
+# v2.5 — nouveautés, visite guidée, derniers textes
+X-Plane 11 et 12, quiz du hublot à ta main, logbook rangé par avion du Hangar	X-Plane 11 and 12, window quiz your way, logbook sorted by Hangar aircraft	X-Plane 11 y 12, quiz de la ventanilla a tu manera, logbook ordenado por avión del Hangar
+FlightBrief fonctionne avec X-Plane 11 et 12 : tracker, rapport de vol, atterrissage mesuré, copilote vocal et rappel « tracker non lancé ». Rien à installer dans X-Plane. Choix du simulateur dans Admin → Simulateur (automatique par défaut).	FlightBrief works with X-Plane 11 and 12: tracker, flight report, measured landing, voice copilot and the "tracker not started" reminder. Nothing to install in X-Plane. Pick your simulator in Admin → Simulator (automatic by default).	FlightBrief funciona con X-Plane 11 y 12: tracker, informe de vuelo, aterrizaje medido, copiloto de voz y aviso «tracker no iniciado». Nada que instalar en X-Plane. Elige el simulador en Admin → Simulador (automático por defecto).
+Quiz du hublot : mode Automatique ou Manuel. En manuel, tu écris tes questions (plusieurs bonnes réponses possibles, texte ou nombre), leur moment d'apparition après le décollage, leur temps de réponse et leurs miles. Bouton « Quiz ! » pour en lancer un tout de suite.	Window quiz: Automatic or Manual mode. In manual mode you write your own questions (several correct answers allowed, text or number), when they appear after takeoff, their answer time and their miles. "Quiz!" button to start one right away.	Quiz de la ventanilla: modo Automático o Manual. En manual escribes tus preguntas (varias respuestas correctas posibles, texto o número), su momento de aparición tras el despegue, su tiempo de respuesta y sus millas. Botón «¡Quiz!» para lanzar uno al instante.
+Bouton ❤ « Don » à côté de « Bug » pour soutenir FlightBrief sur PayPal.	❤ "Donate" button next to "Bug" to support FlightBrief on PayPal.	Botón ❤ «Donar» junto a «Bug» para apoyar FlightBrief en PayPal.
+Logbook : l'appareil enregistré est le nom de ton avion du Hangar (ex. A320-200) et plus son code OACI (A320). Les heures de vol par avion se rangent enfin au bon endroit, y compris pour tes anciens vols.	Logbook: the saved aircraft is now the name of your Hangar aircraft (e.g. A320-200) instead of its ICAO code (A320). Flight hours per aircraft finally land in the right place, including for your older flights.	Logbook: el avión guardado es ahora el nombre de tu avión del Hangar (p. ej. A320-200) y ya no su código OACI (A320). Las horas de vuelo por avión por fin se guardan en el sitio correcto, también para tus vuelos anteriores.
+Quiz automatique : délai du premier quiz, temps de réponse et miles du gagnant réglables.	Automatic quiz: first-quiz delay, answer time and winner's miles are now adjustable.	Quiz automático: retardo del primer quiz, tiempo de respuesta y millas del ganador ajustables.
+Visite guidée : nouvelle étape pour choisir ton simulateur.	Guided tour: new step to choose your simulator.	Visita guiada: nuevo paso para elegir tu simulador.
+Aéroports d'Ouzbékistan sous leurs nouveaux codes OACI (UZTT Tachkent, UZSS Samarcande, UZSB Boukhara…), anciens codes UT toujours reconnus.	Uzbekistan airports under their new ICAO codes (UZTT Tashkent, UZSS Samarkand, UZSB Bukhara…); the old UT codes still work.	Aeropuertos de Uzbekistán con sus nuevos códigos OACI (UZTT Taskent, UZSS Samarcanda, UZSB Bujará…); los antiguos códigos UT siguen reconocidos.
+Carrière : la fenêtre « Détails » d'un tour s'ouvre en haut, et plus au milieu du défilement.	Career: a tour's "Details" window now opens at the top instead of halfway down.	Carrera: la ventana «Detalles» de un tour se abre arriba, y ya no a mitad del desplazamiento.
+Anglais et espagnol : tous les textes restés en français sont traduits.	English and Spanish: every text still left in French is now translated.	Inglés y español: todos los textos que quedaban en francés están traducidos.
+Ton simulateur	Your simulator	Tu simulador
+FlightBrief suit tes vols sur Microsoft Flight Simulator 2020 / 2024 et sur X-Plane 11 / 12. Choisis le tien (Automatique : FlightBrief se connecte à celui qui est lancé). Tu pourras changer ça dans Admin → Simulateur.	FlightBrief tracks your flights in Microsoft Flight Simulator 2020 / 2024 and in X-Plane 11 / 12. Choose yours (Automatic: FlightBrief connects to whichever one is running). You can change this later in Admin → Simulator.	FlightBrief sigue tus vuelos en Microsoft Flight Simulator 2020 / 2024 y en X-Plane 11 / 12. Elige el tuyo (Automático: FlightBrief se conecta al que esté abierto). Podrás cambiarlo en Admin → Simulador.
+{0} étape	{0} leg	{0} etapa
+{0} étape · {1}	{0} leg · {1}	{0} etapa · {1}
+{0} étapes · {1}	{0} legs · {1}	{0} etapas · {1}
+{0} étape ajoutée.	{0} leg added.	{0} etapa añadida.
+{0} étape créée.	{0} leg created.	{0} etapa creada.
+Paris|Lutèce	Paris|Lutetia	París|Paris
+Fine-grained tokens	Fine-grained tokens	Fine-grained tokens
+Only select repositories	Only select repositories	Only select repositories
+Contents : Read and write	Contents: Read and write	Contents: Read and write
+Pages : Read and write	Pages: Read and write	Pages: Read and write
+À bord : le chat voyage avec toi	On board: the chat travels with you	A bordo: el chat viaja contigo
+Atterrissage : assiette (pitch) et angle de crabe mesurés au moment du toucher, dans le rapport de vol et la carte d'atterrissage.	Landing: pitch attitude and crab angle measured at touchdown, in the flight report and the landing card.	Aterrizaje: actitud de cabeceo (pitch) y ángulo de deriva medidos en el momento de la toma, en el informe de vuelo y la tarjeta de aterrizaje.
+Atterrissage mesuré précisément : vitesse verticale exacte à l'impact (lue dans le simulateur), facteur G, vent et vent traversier sur la piste, et une note de A+ à F.	Precisely measured landing: exact vertical speed at impact (read from the simulator), G-force, wind and crosswind on the runway, and a grade from A+ to F.	Aterrizaje medido con precisión: velocidad vertical exacta en el impacto (leída del simulador), factor G, viento y viento cruzado en la pista, y una nota de A+ a F.
+# v2.5 — import VATSIM / IVAO, events, connexion X-Plane
+Accès refusé (clé API invalide ou manquante).	Access denied (invalid or missing API key).	Acceso denegado (clave API no válida o ausente).
+CID VATSIM invalide (3 à 9 chiffres).	Invalid VATSIM CID (3 to 9 digits).	CID de VATSIM no válido (de 3 a 9 cifras).
+VID IVAO invalide (3 à 9 chiffres).	Invalid IVAO VID (3 to 9 digits).	VID de IVAO no válido (de 3 a 9 cifras).
+L'API IVAO demande une clé personnelle (developers.ivao.aero).	The IVAO API requires a personal key (developers.ivao.aero).	La API de IVAO requiere una clave personal (developers.ivao.aero).
+Membre introuvable.	Member not found.	Miembro no encontrado.
+Trop de requêtes : réessaie dans une minute.	Too many requests: try again in a minute.	Demasiadas solicitudes: vuelve a intentarlo en un minuto.
+Route : {0}	Route: {0}	Ruta: {0}
+Event	Event	Evento
+X-Plane 11	X-Plane 11	X-Plane 11
+X-Plane 12	X-Plane 12	X-Plane 12
+X-Plane non détecté sur {0}:{1} (X-Plane 11 ou 12 doit être lancé, avec un vol chargé).	X-Plane not detected on {0}:{1} (X-Plane 11 or 12 must be running, with a flight loaded).	X-Plane no detectado en {0}:{1} (X-Plane 11 o 12 debe estar abierto, con un vuelo cargado).
+# v2.3
+Aucune image pour l'instant	No images yet	Aún no hay imágenes
+Base des parkings injoignable :	Stand database unreachable:	Base de estacionamientos inaccesible:
+Capture non publiée	Screenshot not posted	Captura no publicada
+Ce fichier n'est pas une sauvegarde FlightBrief (flightbrief-data-….json).	This file is not a FlightBrief backup (flightbrief-data-….json).	Este archivo no es una copia de seguridad de FlightBrief (flightbrief-data-….json).
+Ce navigateur bloque le stockage des données (navigation privée ?). FlightBrief ne peut pas garder ton logbook ici.	This browser blocks data storage (private browsing?). FlightBrief cannot keep your logbook here.	Este navegador bloquea el almacenamiento de datos (¿navegación privada?). FlightBrief no puede guardar tu logbook aquí.
+Données à jour (VATSIM / MET Norway).	Data up to date (VATSIM / MET Norway).	Datos actualizados (VATSIM / MET Norway).
+Dossier des sauvegardes	Backups folder	Carpeta de copias de seguridad
+Elle montre tout ton écran, pas seulement le simulateur. Vérifie-la avant de l'envoyer sur Discord.	It shows your whole screen, not just the simulator. Check it before sending it to Discord.	Muestra toda tu pantalla, no solo el simulador. Revísala antes de enviarla a Discord.
+Exporter mes données	Export my data	Exportar mis datos
+FlightBrief dans ton navigateur, sans rien installer : briefing, logbook, carrière, hangar, screens et outils. Le suivi du vol reste réservé à l'appli. Les données ne sont pas partagées : pour retrouver ton logbook en ligne, importe une sauvegarde de l'appli.	FlightBrief in your browser, nothing to install: briefing, logbook, career, hangar, screens and tools. Flight tracking stays in the app. Data is not shared: to get your logbook online, import a backup from the app.	FlightBrief en tu navegador, sin instalar nada: briefing, logbook, carrera, hangar, screens y herramientas. El seguimiento del vuelo queda reservado a la aplicación. Los datos no se comparten: para tener tu logbook en línea, importa una copia de seguridad de la aplicación.
+FlightBrief est déjà ouvert dans un autre onglet. Ferme-le, puis recharge cette page.	FlightBrief is already open in another tab. Close it, then reload this page.	FlightBrief ya está abierto en otra pestaña. Ciérrala y recarga esta página.
+Image non ajoutée	Image not added	Imagen no añadida
+Import impossible	Import failed	Importación imposible
+Importer une sauvegarde	Import a backup	Importar una copia de seguridad
+J'ai déjà FlightBrief : importer mes données	I already have FlightBrief: import my data	Ya tengo FlightBrief: importar mis datos
+La capture d'écran demande l'appli Windows.	Screenshots require the Windows app.	Las capturas requieren la aplicación de Windows.
+Le stockage de ce navigateur est plein ou bloqué.	This browser's storage is full or blocked.	El almacenamiento de este navegador está lleno o bloqueado.
+Le stockage de ce navigateur est plein ou bloqué. Exporte tes données depuis Admin → Données.	This browser's storage is full or blocked. Export your data from Admin → Data.	El almacenamiento de este navegador está lleno o bloqueado. Exporta tus datos desde Admin → Datos.
+Les captures prises pendant un vol suivi sont rattachées automatiquement à son PIREP (onglet Screens).	Screenshots taken during a tracked flight are attached automatically to its PIREP (Screens tab).	Las capturas tomadas durante un vuelo seguido se adjuntan automáticamente a su PIREP (pestaña Screens).
+Les images que tu ajoutes maintenant seront rattachées à ce vol.	Images you add now will be attached to this flight.	Las imágenes que añadas ahora se adjuntarán a este vuelo.
+Mes données	My data	Mis datos
+💾 Mes données	💾 My data	💾 Mis datos
+Navigateur	Browser	Navegador
+Nouvel onglet Screens, à côté du Hangar : consulte toutes tes captures, ajoute tes images et rattache-les à un vol. Il remplace les anciens accès du Logbook et du rapport de vol.	New Screens tab, next to the Hangar: view all your screenshots, add your images and attach them to a flight. It replaces the former buttons in the Logbook and flight report.	Nueva pestaña Screens, junto al Hangar: consulta todas tus capturas, añade tus imágenes y adjúntalas a un vuelo. Sustituye los antiguos accesos del Logbook y del informe de vuelo.
+Ouvrir la version en ligne	Open the online version	Abrir la versión en línea
+Pour reprendre ton logbook de l'appli : Admin → Données → « Ouvrir le dossier » des sauvegardes, puis importe ici le fichier flightbrief-data-….json le plus récent. Les images ne sont pas dans ce fichier.	To bring over your logbook from the app: Admin → Data → “Open folder” under backups, then import the most recent flightbrief-data-….json file here. Images are not in this file.	Para traer tu logbook de la aplicación: Admin → Datos → «Abrir la carpeta» de las copias, y luego importa aquí el archivo flightbrief-data-….json más reciente. Las imágenes no están en ese archivo.
+Prends une capture depuis le Briefing, ou ajoute des images avec le bouton en haut.	Take a screenshot from the Briefing, or add images with the button at the top.	Haz una captura desde el Briefing o añade imágenes con el botón de arriba.
+Recharger la page	Reload the page	Recargar la página
+Remplacer les {0} vols de ce navigateur par les {1} vols du fichier ?	Replace the {0} flights in this browser with the {1} flights in the file?	¿Reemplazar los {0} vuelos de este navegador por los {1} vuelos del archivo?
+Screens	Screens	Screens
+Tes captures d'écran et tes images : consulte-les, ajoutes-en, retouche-les et publie-les sur Discord.	Your screenshots and images: view, add, edit and post them to Discord.	Tus capturas e imágenes: consúltalas, añade otras, edítalas y publícalas en Discord.
+Ton logbook, tes réglages, tes images et ton webhook Discord restent dans ce navigateur : rien n'est envoyé à FlightBrief. Effacer les données du navigateur les supprime, pense à exporter une copie.	Your logbook, settings, images and Discord webhook stay in this browser: nothing is sent to FlightBrief. Clearing the browser's data deletes them, so remember to export a copy.	Tu logbook, ajustes, imágenes y webhook de Discord se quedan en este navegador: no se envía nada a FlightBrief. Borrar los datos del navegador los elimina, así que exporta una copia.
+Toutes les images	All images	Todas las imágenes
+Toutes tes images : captures prises dans FlightBrief et images ajoutées. Clique sur une image pour la retoucher ou la publier.	All your images: screenshots taken in FlightBrief and images you added. Click an image to edit or post it.	Todas tus imágenes: capturas hechas en FlightBrief e imágenes añadidas. Haz clic en una imagen para editarla o publicarla.
+Version en ligne : FlightBrief dans ton navigateur, sans rien installer (sans le suivi du vol).	Online version: FlightBrief in your browser, nothing to install (without flight tracking).	Versión en línea: FlightBrief en tu navegador, sin instalar nada (sin seguimiento del vuelo).
+🌐 Version en ligne	🌐 Online version	🌐 Versión en línea
+Version en ligne	Online version	Versión en línea
+X-Plane, onglet Screens, retouche photo, Discord, parkings et version en ligne	X-Plane, Screens tab, photo editing, Discord, stands and online version	X-Plane, pestaña Screens, edición de fotos, Discord, estacionamientos y versión en línea
+Afficher le watermark	Show the watermark	Mostrar la marca de agua
+Au contact	At the gate	En pasarela
+Au large	Remote stand	En remoto
+Aucun parking assez grand pour cet avion à {0}.	No stand large enough for this aircraft at {0}.	Ningún estacionamiento lo bastante grande para este avión en {0}.
+Aucun parking répertorié pour {0}.	No stands listed for {0}.	Ningún estacionamiento registrado para {0}.
+Aucun poste connu pour {0} à {1} : voici ceux adaptés à ton avion.	No known {0} stand at {1}: here are the ones that fit your aircraft.	Ningún puesto conocido de {0} en {1}: estos son los adecuados para tu avión.
+Aucun salon connecté.	No channel connected.	Ningún canal conectado.
+Aviation générale	General aviation	Aviación general
+Aéroport (OACI)	Airport (ICAO)	Aeropuerto (OACI)
+Base des parkings injoignable : {0}	Stand database unreachable: {0}	Base de estacionamientos inaccesible: {0}
+Cadre	Frame	Encuadre
+Capture introuvable.	Screenshot not found.	Captura no encontrada.
+Ce n'est pas une adresse de webhook Discord (https://discord.com/api/webhooks/…).	This is not a Discord webhook address (https://discord.com/api/webhooks/…).	No es una dirección de webhook de Discord (https://discord.com/api/webhooks/…).
+Ce webhook n'existe plus : crée-en un nouveau dans Discord.	This webhook no longer exists: create a new one in Discord.	Este webhook ya no existe: crea uno nuevo en Discord.
+Cinéma	Cinema	Cine
+Colle le webhook de ton salon dans Admin → Application.	Paste your channel's webhook in Admin → App.	Pega el webhook de tu canal en Admin → Aplicación.
+Compagnie (OACI, facultatif)	Airline (ICAO, optional)	Compañía (OACI, opcional)
+Configure d'abord ton webhook Discord (Admin → Application).	Set up your Discord webhook first (Admin → App).	Configura primero tu webhook de Discord (Admin → Aplicación).
+Configurer	Set up	Configurar
+Contraste	Contrast	Contraste
+Discord a répondu HTTP {0}	Discord replied HTTP {0}	Discord respondió HTTP {0}
+Discord injoignable : {0}	Discord unreachable: {0}	Discord inaccesible: {0}
+Discord n'est pas configuré	Discord is not set up	Discord no está configurado
+Enregistrement impossible	Could not save	No se pudo guardar
+Entre le code OACI de l'aéroport.	Enter the airport's ICAO code.	Introduce el código OACI del aeropuerto.
+Envoyer un message test	Send a test message	Enviar un mensaje de prueba
+Exposition	Exposure	Exposición
+Filtres	Filters	Filtros
+Fret	Cargo	Carga
+Garder ce watermark par défaut	Keep this watermark as default	Usar esta marca de agua por defecto
+Haute altitude	High altitude	Gran altitud
+Heure dorée	Golden hour	Hora dorada
+Il sera appliqué aux prochaines captures.	It will be applied to your next screenshots.	Se aplicará a las próximas capturas.
+Image d'origine	Original image	Imagen original
+Image illisible.	Unreadable image.	Imagen ilegible.
+Image trop lourde pour ce salon Discord.	Image too large for this Discord channel.	Imagen demasiado pesada para este canal de Discord.
+La compagnie se note avec son code OACI à 3 lettres (AFR, BAW, DLH…).	Enter the airline as its 3-letter ICAO code (AFR, BAW, DLH…).	Indica la compañía con su código OACI de 3 letras (AFR, BAW, DLH…).
+Logo, ton nom et FlightBrief. L'image d'origine est gardée : tu peux retirer ou modifier le watermark dans la retouche.	Logo, your name and FlightBrief. The original image is kept: you can remove or change the watermark in the editor.	Logo, tu nombre y FlightBrief. Se conserva la imagen original: puedes quitar o cambiar la marca de agua en el editor.
+Mon nom	My name	Mi nombre
+Noir et blanc	Black and white	Blanco y negro
+Nom de l'appli	App name	Nombre de la aplicación
+Ombres	Shadows	Sombras
+Publication Discord impossible	Could not post to Discord	No se pudo publicar en Discord
+Publie la carte d'atterrissage de ce vol	Posts this flight's landing card	Publica la tarjeta de aterrizaje de este vuelo
+Publie tes captures et tes cartes d'atterrissage dans un salon. Dans Discord : Modifier le salon → Intégrations → Webhooks → Nouveau webhook → Copier l'URL.	Posts your screenshots and landing cards to a channel. In Discord: Edit channel → Integrations → Webhooks → New webhook → Copy URL.	Publica tus capturas y tarjetas de aterrizaje en un canal. En Discord: Editar canal → Integraciones → Webhooks → Nuevo webhook → Copiar URL.
+Publier chaque capture automatiquement	Post every screenshot automatically	Publicar cada captura automáticamente
+Publier chaque carte d'atterrissage automatiquement	Post every landing card automatically	Publicar cada tarjeta de aterrizaje automáticamente
+Publier sur Discord	Post to Discord	Publicar en Discord
+🛬 Publier sur Discord	🛬 Post to Discord	🛬 Publicar en Discord
+Publié sur Discord	Posted to Discord	Publicado en Discord
+Recherche des parkings…	Looking for stands…	Buscando estacionamientos…
+Retire toutes les retouches et le watermark	Removes all edits and the watermark	Quita todos los retoques y la marca de agua
+Retouche	Edit	Edición
+Retouche impossible	Cannot edit	No se puede editar
+Rétro	Retro	Retro
+Salon connecté ✓	Channel connected ✓	Canal conectado ✓
+Saturation	Saturation	Saturación
+Source : X-Plane Scenery Gateway. La première recherche d'un grand aéroport peut prendre quelques secondes.	Source: X-Plane Scenery Gateway. The first search for a large airport can take a few seconds.	Fuente: X-Plane Scenery Gateway. La primera búsqueda de un aeropuerto grande puede tardar unos segundos.
+Taille {0}	Size {0}	Tamaño {0}
+Température	Temperature	Temperatura
+Trop de publications à la suite : réessaie dans un instant.	Too many posts in a row: try again in a moment.	Demasiadas publicaciones seguidas: inténtalo en un momento.
+Trouver un parking	Find a stand	Buscar estacionamiento
+🅿️ Trouver un parking	🅿️ Find a stand	🅿️ Buscar estacionamiento
+Type d'avion inconnu : choisis une catégorie dans la liste.	Unknown aircraft type: pick a category from the list.	Tipo de avión desconocido: elige una categoría de la lista.
+Un poste à la taille de ton avion, en priorité parmi ceux que la compagnie utilise dans la réalité. Données de la communauté X-Plane : dans MSFS, le nom ou la disposition peut différer selon la scène.	A stand that fits your aircraft, first among those the airline uses in real life. X-Plane community data: in MSFS, names or layout may differ depending on the scenery.	Un puesto del tamaño de tu avión, con prioridad a los que la compañía usa en la realidad. Datos de la comunidad X-Plane: en MSFS, el nombre o la disposición puede variar según el escenario.
+Utilisé par {0}	Used by {0}	Usado por {0}
+Vignettage	Vignette	Viñeteado
+Watermark	Watermark	Marca de agua
+Watermark enregistré	Watermark saved	Marca de agua guardada
+Watermark sur les nouvelles captures	Watermark on new screenshots	Marca de agua en las nuevas capturas
+Webhook du salon	Channel webhook	Webhook del canal
+Éclatant	Vivid	Vivo
+✓ Valider le cadre	✓ Apply frame	✓ Aplicar encuadre
+✂ Recadrer	✂ Crop	✂ Recortar
+🎨 Retoucher	🎨 Edit	🎨 Editar
+🎲 Un autre	🎲 Another one	🎲 Otro
+Logo	Logo	Logo
+Opacité	Opacity	Opacidad
+Retouche photo dans l'appli : filtres, recadrage, exposition, contraste, saturation, température, ombres et vignettage. L'image d'origine est toujours gardée.	Photo editing in the app: filters, cropping, exposure, contrast, saturation, temperature, shadows and vignette. The original image is always kept.	Edición de fotos en la aplicación: filtros, recorte, exposición, contraste, saturación, temperatura, sombras y viñeteado. La imagen original siempre se conserva.
+Watermark sur les nouvelles captures : logo, ton nom et FlightBrief, chaque élément se retire dans la retouche. À couper dans les réglages des captures.	Watermark on new screenshots: logo, your name and FlightBrief, each can be removed in the editor. Turn it off in the screenshot settings.	Marca de agua en las nuevas capturas: logo, tu nombre y FlightBrief, cada elemento se quita en el editor. Se desactiva en los ajustes de capturas.
+Discord : publie tes captures et tes cartes d'atterrissage dans ton salon, d'un clic ou automatiquement (Admin → Application).	Discord: post your screenshots and landing cards to your channel, in one click or automatically (Admin → App).	Discord: publica tus capturas y tarjetas de aterrizaje en tu canal, con un clic o automáticamente (Admin → Aplicación).
+Outils : trouve un parking à la taille de ton avion, en priorité ceux que ta compagnie utilise dans la réalité, avec la carte.	Tools: find a stand that fits your aircraft, first among those your airline uses in real life, with a map.	Herramientas: encuentra un estacionamiento del tamaño de tu avión, con prioridad a los que tu compañía usa en la realidad, con mapa.
 `);
 
 FBI18N.use("fr");FBI18N.start(document);
